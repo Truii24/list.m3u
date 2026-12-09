@@ -498,6 +498,24 @@
                 "season_num": 2,
                 "raw_title": "Marvel's The Punisher"
             }
+        ],
+        "movie_36657": [
+            {
+                "ep_id": "36657",
+                "ep_title": "X-Men (2000) - \u2b50 7.0",
+                "url": "https://vixcloud.cc/playlist/200398?token=c6c313f934a0ea364840b2b122f01aa3&expires=1802006576&lang=it",
+                "poster": "https://image.tmdb.org/t/p/w500/qLviQfeOaPysjLoYknc73teh5G1.jpg",
+                "plot": "Gli X-Men, che rappresentano uno stadio successivo dell'evoluzione umana, sono supereroi mutanti, caratterizzati cio\u00e8 da una particolare mutazione genetica che conferisce un potere sovrumano che essi hanno posto al servizio dell'umanit\u00e0. Ma gli uomini temono ci\u00f2 che non possono comprendere e gli X-Men dovranno presto fare i conti con l'intolleranza, il pregiudizio e il rifiuto della razza umana per la quale lottano."
+            }
+        ],
+        "movie_36658": [
+            {
+                "ep_id": "36658",
+                "ep_title": "X-Men 2 (2003) - \u2b50 7.0",
+                "url": "https://vixcloud.cc/playlist/200401?token=544f7bb8e7d43f1ab351bf20bae14b1e&expires=1802006579&lang=it",
+                "poster": "https://image.tmdb.org/t/p/w500/mYguailJki5YgMymhBIID6MuzG1.jpg",
+                "plot": "Magneto (Ian Mckellen) \u00e8 relegato nella prigione di plastica, ma le minacce per la sicurezza degli X-Men non sono finite. Un mutante sembra macchiarsi di un crimine gravissimo; l'attentato alla vita del presidente degli Stati Uniti. Quell'uomo \u00e8 Kurt Wagner (Alan Cumming), alias Nightcrawler. L'attentato scatena una campagna persecutoria nei confronti degli X-Men; il generale Striker viene incaricato di colpire il male alla radice e prepara in imboscata alla scuola speciale del dottor Xavier (Patrick Stewart)."
+            }
         ]
     }
 }
